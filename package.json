@@ -33,7 +33,7 @@
   "dependencies": {
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "electron-store": "^8.1.0"
+    "electron-store": "^11.0.2"
   },
   "build": {
     "appId": "com.playnexus.zmap",
